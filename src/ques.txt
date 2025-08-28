@@ -1,0 +1,27 @@
+ 1. babel
+ 2. transpiler
+ 3. scaffolding 
+
+
+ react- html, css , js
+
+ node modules - sare packages isme hi install hote h 
+public- static files (jaise ki - json files, logo files )
+src- components (building blocks )
+src/assets - images , mp3, mp4
+.gitignore-  node_modules 
+eslint.config.js - (js/jsx)
+index.html- entry file jha pr html or js link hote h 
+package-lock.json - latest version , github compulsory
+package.json - profile , dependencies 
+vite.config.js-  react 
+
+
+
+jsx 
+extension
+react
+javascript +xml (xml is like html)
+ createElement abstraction dom api
+
+ 
